@@ -1,0 +1,41 @@
+#table-header h2{
+  color:blue
+}
+th{
+    background-color: rgba(16, 32, 248, 0.623);
+    color:white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+td{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    text-align: center;
+    
+
+}
+table{
+    border-radius: 5%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-color: rgb(255, 255, 255);
+    
+}
+.col1{
+    background-color: lch(90.55% 28.57 205.02 / 0.911);
+    font-weight: 1000;
+    color:#08060d
+}
+.datarow{
+    background-color: rgb(198, 250, 253);
+    color: #08060d;
+}
+.par{
+  
+  text-align:left;
+}
